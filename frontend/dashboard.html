@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord · Pharmacie</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header><strong>Pharmacie</strong><span id="qui"></span><button id="sortir">Déconnexion</button></header>
+  <main>
+    <h1>Tableau de bord</h1>
+    <p class="erreur" id="erreur" role="alert"></p>
+    <section class="card"><h2>Produits actifs</h2><p class="chiffre" id="produits">…</p></section>
+    <section class="card"><h2>Stocks faibles</h2><ul id="faibles"></ul></section>
+    <section class="card"><h2>Péremption sous 90 jours</h2><ul id="peremptions"></ul></section>
+  </main>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

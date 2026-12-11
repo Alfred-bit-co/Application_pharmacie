@@ -3,14 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pharmacie</title>
+  <title>Connexion · Pharmacie</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <main class="card">
-    <h1>Gestion de pharmacie</h1>
-    <p id="status" role="status">Connexion au serveur…</p>
-  </main>
-  <script type="module" src="js/app.js"></script>
+<body class="centre">
+  <form class="card" id="formulaire">
+    <h1>Pharmacie</h1>
+    <label>Identifiant <input name="login" autocomplete="username" required></label>
+    <label>Mot de passe <input name="motDePasse" type="password" autocomplete="current-password" required></label>
+    <p class="erreur" id="erreur" role="alert"></p>
+    <button>Se connecter</button>
+  </form>
+  <script type="module" src="js/login.js"></script>
 </body>
 </html>

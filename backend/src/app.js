@@ -1,5 +1,6 @@
 ﻿import express from 'express';
 import path from 'node:path';
+import { routesTableau } from './controllers/tableauController.js';
 import { AuthService } from './services/AuthService.js';
 import { peut } from './security/permissions.js';
 
@@ -34,6 +35,7 @@ export function creerApp(db) {
     next();
   };
 
+  routesTableau(app, db, auth, lireJeton);
   app.get('/api/health', (req, res) => res.json({ status: 'ok' }));
 
   app.post('/api/auth/login', async (req, res) => {
@@ -61,3 +63,4 @@ export function creerApp(db) {
 
   return app;
 }
+
